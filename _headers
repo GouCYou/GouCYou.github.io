@@ -1,0 +1,29 @@
+/account
+  X-Robots-Tag: noindex, follow
+/account/*
+  X-Robots-Tag: noindex, follow
+/admin
+  X-Robots-Tag: noindex, follow
+/admin/*
+  X-Robots-Tag: noindex, follow
+/login
+  X-Robots-Tag: noindex, follow
+/api/*
+  X-Robots-Tag: noindex, nofollow
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/serverlogo-ui.15c2b9f29b.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+# Build-generated critical resource hints
+/
+  Link: </assets/content-CbxfSRO7.css>; rel=preload; as=style; crossorigin, </assets/FloatingNotice-EyzxhiPz.css>; rel=preload; as=style; crossorigin, </assets/player-display-OnBPXVZC.css>; rel=preload; as=style; crossorigin, </assets/PlayerAvatar-CPicDfvx.css>; rel=preload; as=style; crossorigin, </assets/useSectionPaging-CF1WqbuE.css>; rel=preload; as=style; crossorigin, </assets/index-CvfK84ln.css>; rel=preload; as=style; crossorigin
+/rank/
+  Link: </assets/content-CbxfSRO7.css>; rel=preload; as=style; crossorigin, </assets/FloatingNotice-EyzxhiPz.css>; rel=preload; as=style; crossorigin, </assets/player-display-OnBPXVZC.css>; rel=preload; as=style; crossorigin, </assets/PlayerAvatar-CPicDfvx.css>; rel=preload; as=style; crossorigin, </assets/useSectionPaging-CF1WqbuE.css>; rel=preload; as=style; crossorigin, </assets/index-CvfK84ln.css>; rel=preload; as=style; crossorigin
+/rank
+  Link: </assets/content-CbxfSRO7.css>; rel=preload; as=style; crossorigin, </assets/FloatingNotice-EyzxhiPz.css>; rel=preload; as=style; crossorigin, </assets/player-display-OnBPXVZC.css>; rel=preload; as=style; crossorigin, </assets/PlayerAvatar-CPicDfvx.css>; rel=preload; as=style; crossorigin, </assets/useSectionPaging-CF1WqbuE.css>; rel=preload; as=style; crossorigin, </assets/index-CvfK84ln.css>; rel=preload; as=style; crossorigin
+/bans/
+  Link: </assets/content-CbxfSRO7.css>; rel=preload; as=style; crossorigin, </assets/FloatingNotice-EyzxhiPz.css>; rel=preload; as=style; crossorigin, </assets/player-display-OnBPXVZC.css>; rel=preload; as=style; crossorigin, </assets/PlayerAvatar-CPicDfvx.css>; rel=preload; as=style; crossorigin, </assets/useSectionPaging-CF1WqbuE.css>; rel=preload; as=style; crossorigin, </assets/index-CvfK84ln.css>; rel=preload; as=style; crossorigin
+/bans
+  Link: </assets/content-CbxfSRO7.css>; rel=preload; as=style; crossorigin, </assets/FloatingNotice-EyzxhiPz.css>; rel=preload; as=style; crossorigin, </assets/player-display-OnBPXVZC.css>; rel=preload; as=style; crossorigin, </assets/PlayerAvatar-CPicDfvx.css>; rel=preload; as=style; crossorigin, </assets/useSectionPaging-CF1WqbuE.css>; rel=preload; as=style; crossorigin, </assets/index-CvfK84ln.css>; rel=preload; as=style; crossorigin
